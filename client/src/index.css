@@ -1,0 +1,31 @@
+:root {
+    --text: #34433d;
+    --muted: #718078;
+    --bg: #f3f6f4;
+    --surface: #ffffff;
+    --surface-soft: #f7faf8;
+    --line: #dfe8e2;
+    --line-strong: #cbd9d0;
+    --accent: #b9df68;
+    --accent-strong: #87b943;
+    --ink: #172a24;
+    --sans: 'Avenir Next', 'Trebuchet MS', sans-serif;
+    --heading: 'Avenir Next', 'Trebuchet MS', sans-serif;
+    --mono: 'SFMono-Regular', Consolas, monospace;
+    font: 15px/145% var(--sans);
+    color: var(--text);
+    background: var(--bg);
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+}
+
+body { 
+    margin: 0; 
+} 
+
+#root { 
+    min-height: 100vh; 
+} 
+
+button, input, select, textarea { font: inherit; }

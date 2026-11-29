@@ -1,0 +1,1 @@
+package com.example.server.repository; import org.springframework.data.jpa.repository.JpaRepository; import com.example.server.model.InstallationTeam; public interface InstallationTeamRepository extends JpaRepository<InstallationTeam,Long> {}
